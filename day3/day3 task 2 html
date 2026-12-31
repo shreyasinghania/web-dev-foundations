@@ -1,0 +1,22 @@
+<htm>
+    <head>
+<title>ATM Cash withdrawal</title>
+    </head>
+    <body>
+<h1>STEPS TO WITHDRAW CASH FROM A ATM</h1>
+<p>
+    <ol>
+        <li>Visit the ATM</li>
+        <li>Insert your ATM card into the machine</li>
+        <li>select your language</li>
+        <li>Enter your ATM PIN</li>
+        <li>Select the cash withdrawal option</li>
+        <li>Enter the amount you want withdraw</li>
+        <li>Confirm the transaction</li>
+        <li>Confirm your cash</li>
+        <li>Take your ATM card and receipt</li>
+    </ol>
+</p>
+    </body>
+
+</htm>
