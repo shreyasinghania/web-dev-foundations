@@ -1,0 +1,9 @@
+git add <filename> // add a specific file
+
+git add . //add all changed files 
+
+git status //to check status of changed files
+
+git commit -m "<your message>" //commit the staged changes
+
+git push or git push origin <branch-name> // to push your changes in github repo
